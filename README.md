@@ -1,91 +1,23 @@
-# Hi, I'm Leela 👋
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Leela
+==============================================================================================================================
 
-### Aspiring AI Engineer | Machine Learning | Generative AI | AI Agents
+Aspiring AI Engineer | Building intelligent solutions with Machine Learning, LLMs and AI Agents
+-----------------------------------------------------------------------------------------------
 
-I’m a Computer Science graduate passionate about building practical and reliable AI solutions. My interests include Machine Learning, Large Language Models, Retrieval-Augmented Generation, and Agentic AI.
+I’m a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning and Generative AI. I enjoy building practical AI applications that solve real-world problems, from predictive systems to intelligent multi-agent workflows. I’m currently focused on strengthening my skills in Python, SQL, RAG, LangGraph, FastAPI and MLOps.
 
-I enjoy transforming ideas into working applications—from predictive machine learning systems to intelligent multi-agent workflows. I’m currently strengthening my expertise in Python, SQL, LangGraph, FastAPI, Docker, MLOps, and AI application deployment.
-
----
-
-## About Me
-
-- 🌍 Based in Andhra Pradesh, India
-- 🔭 Currently building AI-powered applications and machine learning projects
-- 🧠 Learning advanced Machine Learning, Agentic AI, RAG evaluation, and MLOps
-- 🤝 Open to collaborating on AI/ML, Generative AI, RAG, and Data Science projects
-- 💬 Ask me about Python, Machine Learning, LLMs, RAG, LangChain, LangGraph, and FastAPI
-- ✉️ Reach me at [bhavanisela@gmail.com](mailto:bhavanisela@gmail.com)
-
----
-
-## Featured Projects
-
-### Multi-Agent Career Assistant
-
-An AI-powered career guidance system built with LangGraph, LangChain, Groq, FastAPI, and FAISS. It analyzes a user’s skills, identifies learning gaps, creates personalized learning roadmaps, and recommends suitable projects through a supervisor-orchestrated multi-agent workflow.
-
-### AI Data Analysis Agent
-
-An LLM-powered data analysis application that allows users to upload CSV files, ask questions in natural language, generate visualizations, and receive meaningful data-driven insights through an interactive Streamlit interface.
-
-### Sensor Fault Detection
-
-An end-to-end machine learning system that detects Air Pressure System faults in heavy-duty trucks. The project includes data validation, preprocessing, class-imbalance handling with SMOTETomek, XGBoost model training, evaluation, and a FastAPI prediction service deployed with Docker.
-
----
-
-## Technical Skills
-
-### Programming and Databases
+* 🌍  I'm based in Andhra Pradesh, India
+* ✉️  You can contact me at [bhavanisela@gmail.com](mailto:bhavanisela@gmail.com)
+* 🧠  I'm currently learning Advanced Machine Learning, Agentic AI, RAG evaluation, MLOps and scalable AI application deployment
+* 👥  I'm looking to collaborate on Machine Learning, Generative AI, RAG, AI Agent and Data Science projects
+* 💬  Ask me about I love transforming complex AI concepts into simple, useful and production-ready solutions.
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,mongodb,sqlite" />
+<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a><a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" /></a>
 </p>
 
-### Machine Learning and AI
+### Socials
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
+<p align="left"> <a href="https://www.github.com/BhavaniLeela" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/linkedin.com/in/bhavanisela" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
 
-Python · NumPy · Pandas · Scikit-learn · XGBoost · Statistics · Data Visualization · Machine Learning · Deep Learning · LLMs · RAG · Embeddings · FAISS · ChromaDB
-
-### Generative AI and Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,vscode,react,html,css,js" />
-</p>
-
-LangChain · LangGraph · Streamlit · REST APIs · Structured Outputs · Prompt Engineering · Agent Workflows · Model Evaluation · Git and GitHub
-
----
-
-## What I’m Interested In
-
-- Artificial Intelligence and Machine Learning
-- Generative AI and Large Language Models
-- Retrieval-Augmented Generation
-- Multi-Agent Systems
-- Data Science and Predictive Analytics
-- Production-ready AI applications
-
----
-
-## Connect With Me
-
-<p align="left">
-  <a href="https://github.com/BhavaniLeela">
-    <img src="https://img.shields.io/badge/GitHub-BhavaniLeela-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/bhavanisela">
-    <img src="https://img.shields.io/badge/LinkedIn-Bhavani%20Leela-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:bhavanisela@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
-  </a>
-</p>
-
----
-
-> I believe the best way to learn AI is to build, experiment, improve, and make technology useful.
+can you transform this data into much more professional
